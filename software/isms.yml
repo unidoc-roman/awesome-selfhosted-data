@@ -1,0 +1,11 @@
+name: isms.sh
+website_url: https://isms.sh
+source_code_url: https://github.com/unidoc/isms
+description: Information Security Management System for ISO 27001, NIS2, and DORA. Risk register, asset and supplier management, policy lifecycle with Git-native version control, incident management, internal audits, and document export to Word/Excel/PDF. (alternative to Vanta, Drata)
+licenses:
+  - Apache-2.0
+platforms:
+  - Go
+tags:
+  - Document Management
+demo_url: https://isms.sh
